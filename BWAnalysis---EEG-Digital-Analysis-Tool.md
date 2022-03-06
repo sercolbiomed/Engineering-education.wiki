@@ -25,7 +25,7 @@ _Here you can find  the instructions on how to generate an EEG map using the Dig
 ## Detailed Overview
 _BWAnalysis EEG Digital analysis tool has multiple parameters to be used, in this section you can find a description of each of the parts._
 
-###Types of charts: BWAnalysis counts with 12 types of charts. 
+### Types of charts: BWAnalysis counts with 12 types of charts. 
 
 * Spectrum analysis.
 
