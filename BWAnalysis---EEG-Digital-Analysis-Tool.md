@@ -10,7 +10,7 @@
  --- | ---
 | What is EEG Digital analysis?| Thee EEG Digital analysis is a tool that translates the EEG traces into a chart. This visual representation helps to better understand the brain's activities by region, type of waves, or intensity.|
 | How to create an EEG Digital analysis Map? | To create an EEG Digital analysis map it is required to have a recorded EEG study and BWAnalysis installed on the computer. |
-| What kind of digital analysis can be created? | BWAnalysis can create the following maps: Spectrum analysis, Histogram, Spectral Difference, Propagation, positional, Topography, Medium amplitude, Map by frequencies, CSA Spectrum, CSA Compressed, Process Trend, Process Patient Button Events  |
+| What kind of digital analysis can be created? | BWAnalysis can create up to 12 different charts with customizable filters, montages, EEG references points, monochromatic or color patterns, and more.|
 
 
 _Note: BWAnalysis only works on Windows OS._
@@ -19,11 +19,25 @@ _Note: BWAnalysis only works on Windows OS._
 _Note 2: EEG Digital analysis is only available from BWA 1.97_
 
 
-## Concept
+## EEG Digital Analysis
 ### Summary
-_Here you can find  the instructions on how to use the EEG mapping tool for the software BWAnalysis._
+_Here you can find  the instructions on how to generate an EEG map using the Digital analysis tool for the software BWAnalysis._
 ### Detailed Overview
-_In this section provide the details related to your conceptual information. This should allow the users to deep dive into understanding the concept. Use appropriate graphic or video files to explain the details._
+_BWAnalysis EEG Digital analysis tool has multiple parameters to be used, in this section you can find a description of each of the parts._
+
+1. Types of charts: BWAnalysis counts with 12 types of charts. 
+1.1 Spectrum analysis.
+1.2 Histogram.
+1.3 Spectral Difference.
+1.4 Propagation.
+1.5 Positional.
+1.6 Topography.
+1.7 Medium amplitude.
+1.8 Map by frequencies.
+1.9 CSA Spectrum.
+1.10 CSA Compressed.
+1.11 Process Trend
+1.12 Process Patient Button Events  
 ### Example
 _In this section provide an example of the conceptual information you plan to provide. A specific example often helps your users better understand a concept._
 
