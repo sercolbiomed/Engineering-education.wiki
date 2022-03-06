@@ -19,15 +19,15 @@ _Note: BWAnalysis only works on Windows OS._
 _Note 2: EEG Digital analysis is only available from BWA 1.97_
 
 
-## EEG Digital Analysis
-### Summary
+# EEG Digital Analysis
+## Summary
 _Here you can find  the instructions on how to generate an EEG map using the Digital analysis tool for the software BWAnalysis._
-### Detailed Overview
+## Detailed Overview
 _BWAnalysis EEG Digital analysis tool has multiple parameters to be used, in this section you can find a description of each of the parts._
 
-1. Types of charts: BWAnalysis counts with 12 types of charts. 
+###Types of charts: BWAnalysis counts with 12 types of charts. 
 
-*###  Spectrum analysis.
+* Spectrum analysis.
 
 * Histogram.
 
