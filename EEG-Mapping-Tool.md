@@ -2,6 +2,7 @@
 1. These instructions are exclusive to Neurovirtual's software BWAnalysis.
 2. This document is intended for Neurologists and/or EEG technicians that want to perform mapping for their EEG or aEEG Exams.
 3. At the end of this tutorial you will be able to create EEG mapping diagrams.
+![image](https://github.com/sercolbiomed/Engineering-education/blob/main/eeg%20mapping.jpg)
 
 # Background
 
