@@ -27,7 +27,7 @@ _BWAnalysis EEG Digital analysis tool has multiple parameters to be used, in thi
 
 1. Types of charts: BWAnalysis counts with 12 types of charts. 
 
-*1.1 Spectrum analysis.
+* Spectrum analysis.
 
 1.2 Histogram.
 
