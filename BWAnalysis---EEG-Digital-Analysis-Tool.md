@@ -27,7 +27,7 @@ _BWAnalysis EEG Digital analysis tool has multiple parameters to be used, in thi
 
 ### Types of charts: BWAnalysis counts with 10 types of charts. 
 
-* Spectrum analysis: This graphic displays which channels had the biggest response on a particular frequency. The chart displays a 3 axis graphic. On the X-axis is the frequencies value in Hz. On the Y-axis is the channel analyzed. On the Z-axis is the amplitude in uV (microvolts). 
+* ****Spectrum analysis:**** This graphic displays which channels had the biggest response on a particular frequency. The chart displays a 3 axis graphic. On the X-axis is the frequencies value in Hz. On the Y-axis is the channel analyzed. On the Z-axis is the amplitude in uV (microvolts). 
 
 ![image](https://github.com/sercolbiomed/Engineering-education/blob/main/Spectrum%20Analysis%20EEG.jpg)
 
