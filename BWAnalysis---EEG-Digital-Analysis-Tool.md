@@ -9,19 +9,8 @@
 | Information type | Description |
  --- | ---
 | What is EEG Digital analysis?| Thee EEG Digital analysis is a tool that translates the EEG traces into a chart. This visual representation helps to better understand the brain's activities by region, type of waves, or intensity.|
-| How to create an EEG Digital analysis Map? | To create an EEG Digital analysis map it is required to have a recorded EEG study and BWAnalysis installed on the computer. 
-_Note: BWAnalysis is only compatible with Windows OS. EEG mapping is only available from BWA v.1.97_|
-| What kind of digital analysis can be created? | BWAnalysis can create the following maps: -Spectrum analysis -Histogram
-3. Spectral Difference
-4. Propagation 
-5. positional
-6. Topography
-7. Medium amplitude
-8. Map by frequencies
-9. CSA Spectrum
-10. CSA Compressed
-11. Process Trends
-12. Process Patient Button Events  |
+| How to create an EEG Digital analysis Map? | To create an EEG Digital analysis map it is required to have a recorded EEG study and BWAnalysis installed on the computer. |
+| What kind of digital analysis can be created? | BWAnalysis can create the following maps: Spectrum analysis, Histogram, Spectral Difference, Propagation, positional, Topography, Medium amplitude, Map by frequencies, CSA Spectrum, CSA Compressed, Process Trend, Process Patient Button Events  |
 
 ## Concept
 ### Summary
