@@ -29,27 +29,27 @@ _BWAnalysis EEG Digital analysis tool has multiple parameters to be used, in thi
 
 * Spectrum analysis.
 
-1.2 Histogram.
+* Histogram.
 
-1.3 Spectral Difference.
+* Spectral Difference.
 
-1.4 Propagation.
+* Propagation.
 
-1.5 Positional.
+* Positional.
 
-1.6 Topography.
+* Topography.
 
-1.7 Medium amplitude.
+* Medium amplitude.
 
-1.8 Map by frequencies.
+* Map by frequencies.
 
-1.9 CSA Spectrum.
+* CSA Spectrum.
 
-1.10 CSA Compressed.
+* CSA Compressed.
 
-1.11 Process Trend
+* Process Trend
 
-1.12 Process Patient Button Events  
+* Process Patient Button Events  
 
 ### Example
 _In this section provide an example of the conceptual information you plan to provide. A specific example often helps your users better understand a concept._
