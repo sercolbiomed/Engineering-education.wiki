@@ -10,7 +10,7 @@
  --- | ---
 | What is EEG Digital analysis?| Thee EEG Digital analysis is a tool that translates the EEG traces into a chart. This visual representation helps to better understand the brain's activities by region, type of waves, or intensity.|
 | How to create an EEG Digital analysis Map? | To create an EEG Digital analysis map it is required to have a recorded EEG study and BWAnalysis installed on the computer. |
-| What kind of digital analysis can be created? | BWAnalysis can create up to 12 different charts with customizable filters, montages, EEG references points, monochromatic or color patterns, and more.|
+| What kind of digital analysis can be created? | BWAnalysis can create up to 10 different charts with customizable filters, montages, EEG references points, monochromatic or color patterns, and more.|
 
 
 _Note: BWAnalysis only works on Windows OS._
@@ -23,33 +23,38 @@ _Note 2: EEG Digital analysis is only available from BWA 1.97_
 ## Summary
 _Here you can find  the instructions on how to generate an EEG map using the Digital analysis tool for the software BWAnalysis._
 ## Detailed Overview
-_BWAnalysis EEG Digital analysis tool has multiple parameters to be used, in this section you can find a description of each of the parts._
+_BWAnalysis EEG Digital analysis tool has multiple parameters to be used, in this section, you can find a description of each of the parts._
 
-### Types of charts: BWAnalysis counts with 12 types of charts. 
+### Types of charts: BWAnalysis counts with 10 types of charts. 
 
 * Spectrum analysis.
+![image](https://github.com/sercolbiomed/Engineering-education/blob/main/Spectrum%20Analysis%20EEG.jpg)
 
 * Histogram.
+![image](https://github.com/sercolbiomed/Engineering-education/blob/main/Histogram%20Analysis.jpg) 
 
 * Spectral Difference.
+![image](https://github.com/sercolbiomed/Engineering-education/blob/main/Spectral%20Difference%20Analysis.jpg)
 
 * Propagation.
+![image](https://github.com/sercolbiomed/Engineering-education/blob/main/Propagation%20Analysis.jpg)
 
 * Positional.
+![image](https://github.com/sercolbiomed/Engineering-education/blob/main/Positional%20Diagram.jpg) 
 
 * Topography.
+![image](https://github.com/sercolbiomed/Engineering-education/blob/main/Topography%20Diagram.jpg) 
 
-* Medium amplitude.
+* Average amplitude.
+![image](https://github.com/sercolbiomed/Engineering-education/blob/main/Average%20Amplitude%20Diagram.jpg)
 
 * Map by frequencies.
+![image](https://github.com/sercolbiomed/Engineering-education/blob/main/Frequencies%20Analysis.jpg)
 
 * CSA Spectrum.
+![image](https://github.com/sercolbiomed/Engineering-education/blob/main/Compressed%20Spectrum%20Array.jpg)
 
 * CSA Compressed.
-
-* Process Trend
-
-* Process Patient Button Events  
 
 ### Example
 _In this section provide an example of the conceptual information you plan to provide. A specific example often helps your users better understand a concept._
