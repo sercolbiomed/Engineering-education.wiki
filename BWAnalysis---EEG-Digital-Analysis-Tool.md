@@ -1,16 +1,27 @@
 # Preliminary notes
 1. These instructions are exclusive to Neurovirtual's software BWAnalysis.
 2. This document is intended for Neurologists and/or EEG technicians that want to perform mapping for their EEG or aEEG Exams.
-3. At the end of this tutorial you will be able to create EEG mapping diagrams.
+3. At the end of this tutorial you will be able to create EEG mapping diagrams using digital analysis.
 ![image](https://github.com/sercolbiomed/Engineering-education/blob/main/eeg%20mapping.jpg)
 
 # Background
 
 | Information type | Description |
  --- | ---
-| Concept | Use it to provide conceptual information, answering the question "What is this?" |
-| Task | Use it to provide instructional information, answering the question "How to do this?" |
-| Reference | Use it to provide additional information, such as a table with reference values, or additional information |
+| What is EEG Digital analysis?| Thee EEG Digital analysis is a tool that translates the EEG traces into a chart. This visual representation helps to better understand the brain's activities by region, type of waves, or intensity.|
+| How to create an EEG Digital analysis Map? | To create an EEG Digital analysis map it is required to have a recorded EEG study and BWAnalysis installed on the computer. _Note: BWAnalysis is only compatible with Windows OS. EEG mapping is only available from BWA v.1.97_|
+| What kind of digital analysis can be created? | BWAnalysis can create the following maps: 1. Spectrum analysis
+2. Histogram
+3. Spectral Difference
+4. Propagation 
+5. positional
+6. Topography
+7. Medium amplitude
+8. Map by frequencies
+9. CSA Spectrum
+10. CSA Compressed
+11. Process Trends
+12. Process Patient Button Events  |
 
 ## Concept
 ### Summary
