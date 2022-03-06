@@ -1,10 +1,8 @@
-Here you can find a set of example pages. You can use them as guidance on how to organize your own pages on GitHub.
 # Instructions
-1. Choose the project to document.
-2. Define your target audience.
-3. Define the deliverable you will create for your target audience.
-4. Develop the UA asset.
-5. Publish the UA asset.
+1. These instructions are exclusive to Neurovirtual's software BWAnalysis.
+2. This document is intended for Neurologists and EEG technicians that want to perform mapping for their EEG or aEEG Exams.
+3. At the end of this tutorial you will be able to create EEG mapping diagrams.
+
 # Templates
 To make your work easier, there are several templates that represent the different information types you can use to write your software documentation.
 When writing your pages, make sure you keep the different types of information clearly separated. This means that you use:
@@ -17,7 +15,7 @@ When writing your pages, make sure you keep the different types of information c
 
 ## Concept
 ### Summary
-_In this section provide a brief summary of the conceptual information you plan to provide. This should allow the users to understand what they will find on this page._
+_Here you can find  the instructions on how to use the EEG mapping tool for the software BWAnalysis._
 ### Detailed Overview
 _In this section provide the details related to your conceptual information. This should allow the users to deep dive into understanding the concept. Use appropriate graphic or video files to explain the details._
 ### Example
