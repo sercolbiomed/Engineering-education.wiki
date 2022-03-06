@@ -10,7 +10,7 @@
  --- | ---
 | What is EEG Digital analysis?| Thee EEG Digital analysis is a tool that translates the EEG traces into a chart. This visual representation helps to better understand the brain's activities by region, type of waves, or intensity.|
 | How to create an EEG Digital analysis Map? | To create an EEG Digital analysis map it is required to have a recorded EEG study and BWAnalysis installed on the computer. |
-| What kind of digital analysis can be created? | BWAnalysis can create up to 10 different charts with customizable filters, montages, EEG references points, monochromatic or color patterns, and more.|
+| What kind of digital analysis can be created? | BWAnalysis can create up to 9 different charts with customizable filters, montages, EEG references points, monochromatic or color patterns, and more.|
 
 
 _Note: BWAnalysis only works on Windows OS._
@@ -27,7 +27,8 @@ _BWAnalysis EEG Digital analysis tool has multiple parameters to be used, in thi
 
 ### Types of charts: BWAnalysis counts with 10 types of charts. 
 
-* Spectrum analysis.
+* Spectrum analysis: This graphic displays which channels had the biggest response on a particular frequency. The chart displays a 3 axis graphic. On the X-axis is the frequencies value in Hz. On the Y-axis is the channel analyzed. On the Z-axis is the amplitude in uV (microvolts). 
+
 ![image](https://github.com/sercolbiomed/Engineering-education/blob/main/Spectrum%20Analysis%20EEG.jpg)
 
 * Histogram.
@@ -54,7 +55,6 @@ _BWAnalysis EEG Digital analysis tool has multiple parameters to be used, in thi
 * CSA Spectrum.
 ![image](https://github.com/sercolbiomed/Engineering-education/blob/main/Compressed%20Spectrum%20Array.jpg)
 
-* CSA Compressed.
 
 ### Example
 _In this section provide an example of the conceptual information you plan to provide. A specific example often helps your users better understand a concept._
