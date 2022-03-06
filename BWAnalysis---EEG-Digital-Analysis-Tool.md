@@ -14,7 +14,10 @@
 
 
 _Note: BWAnalysis only works on Windows OS._
+
+
 _Note 2: EEG Digital analysis is only available from BWA 1.97_
+
 
 ## Concept
 ### Summary
