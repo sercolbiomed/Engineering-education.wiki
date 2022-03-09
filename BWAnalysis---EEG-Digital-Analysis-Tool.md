@@ -31,7 +31,7 @@ _BWAnalysis EEG Digital analysis tool has multiple parameters to be used, in thi
 
 ![image](https://github.com/sercolbiomed/Engineering-education/blob/main/Spectrum%20Analysis%20EEG.jpg)
 
-* **Histogram:** This graphic displays on a histogram the percentage of activity
+* **Histogram:** This graphic displays a histogram; each column represents one of the types of brain waves (Alfa, Beta-1, Beta-2, Beta-3, Delta and Tetha). The bars display what percentage of each signal is present on each of the channels displayed
 ![image](https://github.com/sercolbiomed/Engineering-education/blob/main/Histogram%20Analysis.jpg) 
 
 * **Spectral Difference.:**
