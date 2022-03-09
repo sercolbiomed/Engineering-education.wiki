@@ -43,7 +43,7 @@ _BWAnalysis EEG Digital analysis tool has multiple parameters to be used, in thi
 * Positional.
 ![image](https://github.com/sercolbiomed/Engineering-education/blob/main/Positional%20Diagram.jpg) 
 
-* Topography.
+* **Topography:** The chart has a color scale on the left side. The color indicates the uV values going from -50uV to +50uV. On the right side it is displayed the activity per frequencies.
 ![image](https://github.com/sercolbiomed/Engineering-education/blob/main/Topography%20Diagram.jpg) 
 
 * Average amplitude.
