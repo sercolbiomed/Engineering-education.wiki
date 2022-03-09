@@ -34,10 +34,10 @@ _BWAnalysis EEG Digital analysis tool has multiple parameters to be used, in thi
 * **Histogram:** This graphic displays a histogram; each column represents one of the types of brain waves (Alfa, Beta-1, Beta-2, Beta-3, Delta and Tetha). The bars display what percentage of each signal is present on each of the channels displayed
 ![image](https://github.com/sercolbiomed/Engineering-education/blob/main/Histogram%20Analysis.jpg) 
 
-* **Spectral Difference.:**
+* **Spectral Difference:**
 ![image](https://github.com/sercolbiomed/Engineering-education/blob/main/Spectral%20Difference%20Analysis.jpg)
 
-* Propagation.
+* **Propagation:** The diagram displays a 2 seconds trace. The signal is divided into 16 segments of 0.125  seconds. On the left side the EEG signals are shown and each segment is marked using the dotted lines. On the right side of the screen, the brain activity is shown graphically so it can be identified the spot where a specific event is occurring.
 ![image](https://github.com/sercolbiomed/Engineering-education/blob/main/Propagation%20Analysis.jpg)
 
 * Positional.
