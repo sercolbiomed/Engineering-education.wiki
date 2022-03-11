@@ -60,16 +60,18 @@ The histogram section indicates the percentage of activities per wave(Delta, The
 ![image](https://github.com/sercolbiomed/Engineering-education/blob/main/Compressed%20Spectrum%20Array.jpg)
 
 
-### How to generate an EEG digital analysis map?
-_In this section provide an example of the conceptual information you plan to provide. A specific example often helps your users better understand a concept._
-
+# How to generate an EEG digital analysis map?
+_In this section provide an example of how to generate an EEG Digital Analysis Map._
 ## Task
-### Summary
-_In this section provide a brief summary of the task or procedure information you plan to provide. This should allow the users to understand what they will achieve when following the steps described on this page._
+Create one or multiple EEG digital Analysis maps, save the maps as an image file, and add one or multiple EEG Digital analysis maps to a report
 ### Prerequisites
-_In this section provide information on the steps, knowledge, or artifacts that the users need to have before trying to follow the steps of your task. This should ensure that the users are properly prepared to perform the steps described on this page._
+To perform an EEG Digital analysis map it is required:
+* To have BWAnalysis installed.
+* To have an EEG study.
+* To have Microsoft word installed.
 ### Steps
-_In this section provide the steps that the users need to follow to achieve the needed result. Make sure you focus on the exact steps that the user needs to perform._
+1. **Selecting the periods:** BWAnalysis allows to select 2-seconds periods for the EEG digital analysis. Identify the sections you want to select
+In case you require to select longer periods, 
 ### Result
 _In this section provide information on the expected result, once the user performs the steps of the task._
 ### Example
@@ -81,5 +83,3 @@ _In this section provide a brief summary of the reference information plan to pr
 ### <Freestyle Heading>
 _Choose an appropriate heading for your reference information, then list it. Often the table format fits nice for reference information._
 ### <Freestyle Heading>
-
-_Choose an appropriate heading for your reference information, then list it. Often the table format fits nice for reference information._
