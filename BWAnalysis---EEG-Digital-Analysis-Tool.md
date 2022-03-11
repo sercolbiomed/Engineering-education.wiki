@@ -31,34 +31,37 @@ _BWAnalysis EEG Digital analysis tool has multiple parameters to be used, in thi
 
 ![image](https://github.com/sercolbiomed/Engineering-education/blob/main/Spectrum%20Analysis%20EEG.jpg)
 
-* **Histogram:** This graphic displays a histogram; each column represents one of the types of brain waves (Alfa, Beta-1, Beta-2, Beta-3, Delta and Tetha). The bars display what percentage of each signal is present on each of the channels displayed
+* **Histogram:** This graphic displays a histogram; each column represents one of the types of brain waves (Alfa, Beta-1, Beta-2, Beta-3, Delta, and Theta). The bars display what percentage of each signal is present on each of the channels displayed
 ![image](https://github.com/sercolbiomed/Engineering-education/blob/main/Histogram%20Analysis.jpg) 
 
 * **Spectral Difference:**
 ![image](https://github.com/sercolbiomed/Engineering-education/blob/main/Spectral%20Difference%20Analysis.jpg)
 
-* **Propagation:** The diagram displays a 2 seconds trace. The signal is divided into 16 segments of 0.125  seconds. On the left side the EEG signals are shown and each segment is marked using the dotted lines. On the right side of the screen, the brain activity is shown graphically so it can be identified the spot where a specific event is occurring.
+* **Propagation:** The diagram displays a 2 seconds trace. The signal is divided into 16 segments of 0.125  seconds. On the left side, the EEG signals are shown and each segment is marked using the dotted lines. On the right side of the screen, the brain activity is shown graphically so it can be identified the spot where a specific event is occurring.
+The color scale on the right side indicates the voltage values in uV. This montage allows changing the montage to visualize different schemes.
 ![image](https://github.com/sercolbiomed/Engineering-education/blob/main/Propagation%20Analysis.jpg)
 
 * Positional.
 ![image](https://github.com/sercolbiomed/Engineering-education/blob/main/Positional%20Diagram.jpg) 
 
-* **Topography:** The chart has a color scale on the left side. The color indicates the uV values going from -50uV to +50uV. On the right side it is displayed the activity per frequencies.
+* **Topography:** the chart is divided into 2 sections. The upper section indicates the percentage of activity per wave type (Delta, Theta, Alpha, Beta-1, Beta-2, and Beta-3). The percentage is indicated using the color scale on the right side of the chart.
+The lower section shows the uV values per wave type (Delta, Theta, Alpha, Beta-1, Beta-2, and Beta-3). The uV value is indicated using the color scale on the right side of the chart.
 ![image](https://github.com/sercolbiomed/Engineering-education/blob/main/Topography%20Diagram.jpg) 
 
-* Average amplitude.
+* **Average amplitude:**  The chart is divided into 2 sections; First, the brain chart section indicates the overall uV measurement per region. The value can be read using the color scale on the right side of the chart. 
+
+The histogram section indicates the percentage of activities per wave(Delta, Theta, Alpha, Beta1, Beta2, and Beta3). The chart analyzes and combines all the channels described on the lower part of the histograms. 
 ![image](https://github.com/sercolbiomed/Engineering-education/blob/main/Average%20Amplitude%20Diagram.jpg)
 
-* Map by frequencies.
+* **Map by frequencies:** The chart indicates the brain's activity in uV by frequencies.
 ![image](https://github.com/sercolbiomed/Engineering-education/blob/main/Frequencies%20Analysis.jpg)
 
 * CSA Spectrum.
 ![image](https://github.com/sercolbiomed/Engineering-education/blob/main/Compressed%20Spectrum%20Array.jpg)
 
 
-### Example
+### How to generate an EEG digital analysis map?
 _In this section provide an example of the conceptual information you plan to provide. A specific example often helps your users better understand a concept._
-
 
 ## Task
 ### Summary
