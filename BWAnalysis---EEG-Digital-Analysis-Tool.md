@@ -37,8 +37,7 @@ _BWAnalysis EEG Digital analysis tool has multiple parameters to be used, in thi
 * **Spectral Difference:**
 ![image](https://github.com/sercolbiomed/Engineering-education/blob/main/Spectral%20Difference%20Analysis.jpg)
 
-* **Propagation:** The diagram displays a 2 seconds trace. The signal is divided into 16 segments of 0.125  seconds. On the left side, the EEG signals are shown and each segment is marked using the dotted lines. On the right side of the screen, the brain activity is shown graphically so it can be identified the spot where a specific event is occurring.
-The color scale on the right side indicates the voltage values in uV. This montage allows changing the montage to visualize different schemes.
+* **Propagation:** The diagram displays a 2 seconds trace. The signal is divided into 16 segments of 0.125  seconds. On the left side, the EEG signals are shown and each segment is marked using the dotted lines. On the right side of the screen, the brain activity is shown graphically so it can be identified the spot where a specific event is occurring. The color scale on the right side indicates the voltage values in uV. This montage allows changing the montage to visualize different schemes.
 ![image](https://github.com/sercolbiomed/Engineering-education/blob/main/Propagation%20Analysis.jpg)
 
 * Positional.
@@ -49,7 +48,6 @@ The lower section shows the uV values per wave type (Delta, Theta, Alpha, Beta-1
 ![image](https://github.com/sercolbiomed/Engineering-education/blob/main/Topography%20Diagram.jpg) 
 
 * **Average amplitude:**  The chart is divided into 2 sections; First, the brain chart section indicates the overall uV measurement per region. The value can be read using the color scale on the right side of the chart. 
-
 The histogram section indicates the percentage of activities per wave(Delta, Theta, Alpha, Beta1, Beta2, and Beta3). The chart analyzes and combines all the channels described on the lower part of the histograms. 
 ![image](https://github.com/sercolbiomed/Engineering-education/blob/main/Average%20Amplitude%20Diagram.jpg)
 
