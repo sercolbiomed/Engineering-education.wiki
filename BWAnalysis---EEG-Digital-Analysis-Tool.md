@@ -40,7 +40,7 @@ _BWAnalysis EEG Digital analysis tool has multiple parameters to be used, in thi
 * **Propagation:** The diagram displays a 2 seconds trace. The signal is divided into 16 segments of 0.125  seconds. On the left side, the EEG signals are shown and each segment is marked using the dotted lines. On the right side of the screen, the brain activity is shown graphically so it can be identified the spot where a specific event is occurring. The color scale on the right side indicates the voltage values in uV. This montage allows changing the montage to visualize different schemes.
 ![image](https://github.com/sercolbiomed/Engineering-education/blob/main/Propagation%20Analysis.jpg)
 
-* Positional.
+* **Positional:**  The diagram displays the 2 seconds trace of the period selected. All the channels are organized as they would be physically located. Each trace is using the REF channel as a reference.
 ![image](https://github.com/sercolbiomed/Engineering-education/blob/main/Positional%20Diagram.jpg) 
 
 * **Topography:** the chart is divided into 2 sections. The upper section indicates the percentage of activity per wave type (Delta, Theta, Alpha, Beta-1, Beta-2, and Beta-3). The percentage is indicated using the color scale on the right side of the chart.
@@ -54,7 +54,7 @@ The histogram section indicates the percentage of activities per wave(Delta, The
 * **Map by frequencies:** The chart indicates the brain's activity in uV by frequencies.
 ![image](https://github.com/sercolbiomed/Engineering-education/blob/main/Frequencies%20Analysis.jpg)
 
-* CSA Spectrum.
+* CSA Spectrum: The chart shows the peaks of activities by the types of brain waves (Alfa, Beta-1, Beta-2, Beta-3, Delta, and Theta). All the channels are organized as they would be physically located.
 ![image](https://github.com/sercolbiomed/Engineering-education/blob/main/Compressed%20Spectrum%20Array.jpg)
 
 
@@ -69,7 +69,11 @@ To perform an EEG Digital analysis map it is required:
 * To have Microsoft word installed.
 ### Steps
 1. **Selecting the periods:** BWAnalysis allows to select 2-seconds periods for the EEG digital analysis. Identify the sections you want to select
-In case you require to select longer periods, 
+In case you require to select longer periods, it will be required to add multiple 2-seconds. 
+* To select a period go to the route **Period>Select**
+* Click on the segment or segments that you would like to process.
+* Execute the FFT, **Period>Execute FFT**
+* Go to the tab **Digital Analysis** and select the diagram that you want to visualize
 ### Result
 _In this section provide information on the expected result, once the user performs the steps of the task._
 ### Example
