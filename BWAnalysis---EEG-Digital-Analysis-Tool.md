@@ -54,7 +54,7 @@ The histogram section indicates the percentage of activities per wave(Delta, The
 * **Map by frequencies:** The chart indicates the brain's activity in uV by frequencies.
 ![image](https://github.com/sercolbiomed/Engineering-education/blob/main/Frequencies%20Analysis.jpg)
 
-* CSA Spectrum: The chart shows the peaks of activities by the types of brain waves (Alfa, Beta-1, Beta-2, Beta-3, Delta, and Theta). All the channels are organized as they would be physically located.
+* **CSA Spectrum**: The chart shows the peaks of activities by the types of brain waves (Alfa, Beta-1, Beta-2, Beta-3, Delta, and Theta). All the channels are organized as they would be physically located.
 ![image](https://github.com/sercolbiomed/Engineering-education/blob/main/Compressed%20Spectrum%20Array.jpg)
 
 
@@ -67,17 +67,19 @@ To perform an EEG Digital analysis map it is required:
 * To have BWAnalysis installed.
 * To have an EEG study.
 * To have Microsoft word installed.
-### Steps
+### Steps 
 1. **Selecting the periods:** BWAnalysis allows to select 2-seconds periods for the EEG digital analysis. Identify the sections you want to select
 In case you require to select longer periods, it will be required to add multiple 2-seconds. 
-* To select a period go to the route **Period>Select**
+* To select a period go to the tab **Period>Select**
 * Click on the segment or segments that you would like to process.
-* Execute the FFT, **Period>Execute FFT**
+2. **Execute the FFT:** to Execute the FFT, go to the tab **Period>Execute FFT**
 * Go to the tab **Digital Analysis** and select the diagram that you want to visualize
+
 ### Result
-_In this section provide information on the expected result, once the user performs the steps of the task._
+_The result will be different depending on the number of periods selected and the diagram selected._
+
 ### Example
-_In this section example on performing the steps to achieve the expected result._
+_In this section examples on performing the steps to achieve the expected result._
 
 ## Reference
 ### Summary
