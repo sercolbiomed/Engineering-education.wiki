@@ -2,7 +2,6 @@
 1. These instructions are exclusive to Neurovirtual's software BWAnalysis.
 2. This document is intended for Neurologists and/or EEG technicians that want to perform mapping for their EEG or aEEG Exams.
 3. At the end of this tutorial you will be able to create EEG mapping diagrams using digital analysis.
-![image](https://github.com/sercolbiomed/Engineering-education/blob/main/eeg%20mapping.jpg)
 
 # Background
 
@@ -77,13 +76,5 @@ In case you require to select longer periods, it will be required to add multipl
 
 ### Result
 _The result will be different depending on the number of periods selected and the diagram selected._
-
-### Example
-_In this section examples on performing the steps to achieve the expected result._
-
-## Reference
-### Summary
-_In this section provide a brief summary of the reference information plan to provide. This should allow the users to understand what they will find on this page._
-### <Freestyle Heading>
-_Choose an appropriate heading for your reference information, then list it. Often the table format fits nice for reference information._
-### <Freestyle Heading>
+Example of an EEG Digital analysis Map
+![image](https://github.com/sercolbiomed/Engineering-education/blob/main/eeg%20mapping.jpg)
