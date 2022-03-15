@@ -10,6 +10,7 @@
 | **What is EEG Digital analysis?**| Thee EEG Digital analysis is a tool that translates the EEG traces into a chart. This visual representation helps to better understand the brain's activities by region, type of waves, or intensity.|
 | **How to create an EEG Digital analysis Map?** | To create an EEG Digital analysis map it is required to have a recorded EEG study and BWAnalysis installed on the computer. |
 | **What kind of digital analysis can be created?** | BWAnalysis can create up to 9 different charts with customizable filters, montages, EEG references points, monochromatic or color patterns, and more.|
+| **What is FFT?** | A FFT or _Fast Fourier Transform_ is an algorithm that translates a vector from the time domain into the frequency domain.|
 
 
 _**Note:** BWAnalysis only works on Windows OS._
