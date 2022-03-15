@@ -23,7 +23,7 @@ _**Note 2:** EEG Digital analysis is only available from BWA 1.97_
 ## Summary
 _Here you can find  the instructions on how to generate an EEG map using the Digital analysis tool for the software BWAnalysis._
 ## Detailed Overview
-_BWAnalysis EEG Digital analysis tool has multiple parameters to be used, in this section, you can find a description of each of the parts._
+_BWAnalysis EEG Digital analysis tool has multiple parameters to be used, in this section, you can find a description of each of the parts. It is important to mention that the tool results has parameters that affect the cosmetics of the _
 
 ### Types of charts: BWAnalysis counts with 10 types of charts. 
 
