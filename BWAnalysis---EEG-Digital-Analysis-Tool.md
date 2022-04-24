@@ -80,7 +80,7 @@ In case you require to select longer periods, it will be required to add multipl
 ![image](https://github.com/sercolbiomed/Engineering-education/blob/main/EEG%20PIC%203.png)
 
 * Go to the tab **Digital Analysis** and select the diagram that you want to visualize
-![image](https://github.com/sercolbiomed/Engineering-education/blob/main/EEG%20PIC%204.png)
+![image](https://github.com/sercolbiomed/Engineering-education/blob/main/EEG%20PIC%205.png)
 
 ### Result
 _The result will be different depending on the number of periods selected and the diagram selected._
