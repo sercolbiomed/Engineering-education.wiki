@@ -71,9 +71,16 @@ To perform an EEG Digital analysis map it is required:
 1. **Selecting the periods:** BWAnalysis allows to select 2-seconds periods for the EEG digital analysis. Identify the sections you want to select
 In case you require to select longer periods, it will be required to add multiple 2-seconds. 
 * To select a period go to the tab **Period>Select**
+![image](https://github.com/sercolbiomed/Engineering-education/blob/main/EEG%20PIC%201.png)
+
 * Click on the segment or segments that you would like to process.
+![image](https://github.com/sercolbiomed/Engineering-education/blob/main/EEG%20PIC%202.png)
+
 2. **Execute the FFT:** to Execute the FFT, go to the tab **Period>Execute FFT**
+![image](https://github.com/sercolbiomed/Engineering-education/blob/main/EEG%20PIC%203.png)
+
 * Go to the tab **Digital Analysis** and select the diagram that you want to visualize
+![image](https://github.com/sercolbiomed/Engineering-education/blob/main/EEG%20PIC%204.png)
 
 ### Result
 _The result will be different depending on the number of periods selected and the diagram selected._
